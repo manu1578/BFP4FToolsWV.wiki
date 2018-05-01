@@ -1,6 +1,6 @@
 # Research Information
 * The QOS Process
-* maplist.con
+* [maplist.con](https://github.com/zeroKilo/BFP4FToolsWV/wiki/File-maplist.con)
 * SSL Bypass
 * [RTTI](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Run-Time-Type-Information---RTTI)
 
