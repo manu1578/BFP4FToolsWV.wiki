@@ -8,7 +8,7 @@
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
 * Reactivate Blaze Logs
 * [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
-* Interesting Log Breakpoints
+* [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
 
 
 ## Game Executable
