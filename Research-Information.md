@@ -17,7 +17,7 @@ Here the research was done only for the 2015er executable, so all following link
 * Reactivate Blaze Logs
 * Magma
 * Webserver
-* Javascript Interface
+* [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
 
 
 ## Codebase related Games
