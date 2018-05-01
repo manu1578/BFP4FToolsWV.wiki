@@ -9,4 +9,4 @@
 * The game was active from 2010 - 2015
 * With the [Battle Field Bad Company 2 Server leak](https://www.unknowncheats.me/forum/battlefield-bad-company-2-a/64053-bfbc2-server-files-leak.html) there are also debug information available that can be used for compare reversing
 * There exists a 2010 version game and server executable but only a 2015 game executable (see google link on main github page)
-* Only the game executable uses [ASLR](https://en.wikipedia.org/wiki/Address_space_layout_randomization), which can be deactivated with a flag or tool, so offsets in IDA match in debuggers
+* Only the game executable uses [ASLR](https://en.wikipedia.org/wiki/Address_space_layout_randomization), which can be deactivated with a flag or [tool](https://github.com/zeroKilo/ALSRemover), so offsets in IDA match in debuggers
