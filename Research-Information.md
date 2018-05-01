@@ -1,1 +1,30 @@
 # Research Information
+* The QOS Process
+* maplist.con
+* SSL Bypass
+* RTTI
+
+## Dedicated Server Executable
+* Reversed Functions
+* Reactivate Blaze Logs
+* Remote Console, RCON
+* Interesting Log Breakpoints
+
+
+## Game Executable
+Here the research was done only for the 2015er executable, so all following links refer to that exe
+* Reversed Functions
+* Reactivate Blaze Logs
+* Magma
+* Webserver
+* Javascript Interface
+
+
+## Codebase related Games
+* [Battle Field 2](http://battlefield.wikia.com/wiki/Battlefield_2) (2005, same game engine)
+* [Battle Field 2142](http://battlefield.wikia.com/wiki/Battlefield_2142) (2006, same game engine)
+* [Battle Field Heroes](http://battlefield.wikia.com/wiki/Battlefield_Heroes) (2009, same game engine)
+* [Battle Field Online](http://battlefield.wikia.com/wiki/Battlefield_Online) (2010, same game engine)
+* [Battle Field 1942](http://battlefield.wikia.com/wiki/Battlefield_1942) (2002, same style of server settings)
+* [Battle Field Vietnam](http://battlefield.wikia.com/wiki/Battlefield_Vietnam) (2004, same style of server settings)
+* [Battle Field 3](http://battlefield.wikia.com/wiki/Battlefield_3)(2011, very next game using blaze backend)
