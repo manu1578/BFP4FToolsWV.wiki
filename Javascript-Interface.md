@@ -1,261 +1,261 @@
 # Javascript Interface
 
-The game executable can be controlled from within the browser. To accomplish this, the webkit blends new javaobjects into the `this` namespace, here is a list of objects and their functions
+The game executable can be controlled from within the browser. To accomplish this, the webkit blends in new javascript objects into the `this` namespace, here a list of all known objects and their functionnames
 
- * `this`
- * `.audio`
- * `..canApply`
- * `..eax`
- * `..hasEAX`
- * `..hasZenithBoard`
- * `..inCriticalState`
- * `..needRestart`
- * `..quality`
+`this
+.audio
+..canApply
+..eax
+..hasEAX
+..hasZenithBoard
+..inCriticalState
+..needRestart
+..quality
 
- * `.backend`
- * `..onConnectionLost`
- * `..onConnectionEstablished`
+.backend
+..onConnectionLost
+..onConnectionEstablished
 
- * `.controls`
- * `.._defaultGameControlMap`
- * `..activeMap`
- * `..forceSetLastInput`
- * `..getKeyMapping`
- * `..getMappedString`
- * `..invertMouse`
- * `..lastDuplicateInput`
- * `..mapInput`
- * `..mousePitchFactor`
- * `..mouseSensitivityMultiplier`
- * `..mouseSmoothing`
- * `..mouseYawFactor`
+.controls
+.._defaultGameControlMap
+..activeMap
+..forceSetLastInput
+..getKeyMapping
+..getMappedString
+..invertMouse
+..lastDuplicateInput
+..mapInput
+..mousePitchFactor
+..mouseSensitivityMultiplier
+..mouseSmoothing
+..mouseYawFactor
 
- * `.doll`
- * `..addItem`
- * `..addItemEx`
- * `..camAzimuth`
- * `..camDistance`
- * `..camTransitionTime`
- * `..camZenith`
- * `..clearItems`
- * `..defaultCamDistance`
- * `..getDestRect`
- * `..getItems`
- * `..hasItem`
- * `..idealCamAzimuth`
- * `..idealCamDistance`
- * `..idealCamZenith`
- * `..init`
- * `..playEmote`
- * `..removeItem`
- * `..saveMugshot`
- * `..setCameraLookAt`
- * `..setDestRect`
- * `..setTeam`
- * `..teleportCamera`
- * `..textureHeight`
- * `..textureWidth`
- * `..updateItems`
- * `..visible`
+.doll
+..addItem
+..addItemEx
+..camAzimuth
+..camDistance
+..camTransitionTime
+..camZenith
+..clearItems
+..defaultCamDistance
+..getDestRect
+..getItems
+..hasItem
+..idealCamAzimuth
+..idealCamDistance
+..idealCamZenith
+..init
+..playEmote
+..removeItem
+..saveMugshot
+..setCameraLookAt
+..setDestRect
+..setTeam
+..teleportCamera
+..textureHeight
+..textureWidth
+..updateItems
+..visible
 
- * `.frontend`
- * `..onDisabled`
- * `..onEnabled`
- * `..activationDetails`
- * `..activationReason`
+.frontend
+..onDisabled
+..onEnabled
+..activationDetails
+..activationReason
 
- * `.frontendCoreLoop`
- * `..asyncPaint`
+.frontendCoreLoop
+..asyncPaint
 
- * `.game`
- * `..enableMusic`
- * `..firstTimePlaying`
- * `..hostServer`
- * `..loadingProgress`
- * `..mapName`
- * `..markTutorialAsCompleted`
- * `..onBeginRoundStateChanged`
- * `..onLoadingAborted`
- * `..onLoadingComplete`
- * `..onLoadingProgressUpdated`
- * `..onLoadingStart`
- * `..playNow`
- * `..quitGame`
- * `..readyToPlay`
- * `..restartExe`
- * `..skipTutorial`
- * `..startNewRound`
- * `..startTutorial`
- * `..timeToNextStateChange`
- * `..tutorialStatus`
- * `..version`
+.game
+..enableMusic
+..firstTimePlaying
+..hostServer
+..loadingProgress
+..mapName
+..markTutorialAsCompleted
+..onBeginRoundStateChanged
+..onLoadingAborted
+..onLoadingComplete
+..onLoadingProgressUpdated
+..onLoadingStart
+..playNow
+..quitGame
+..readyToPlay
+..restartExe
+..skipTutorial
+..startNewRound
+..startTutorial
+..timeToNextStateChange
+..tutorialStatus
+..version
 
- * `.general`
- * `..getWindowSize`
- * `..autoReload`
- * `..cancel`
- * `..apply`
+.general
+..getWindowSize
+..autoReload
+..cancel
+..apply
 
- * `.itemdb`
- * `..behavior`
- * `..category`
- * `..categoryId`
- * `..categoryName`
- * `..classId`
- * `..consumable`
- * `..criterias`
- * `..daily`
- * `..dependencies`
- * `..equippable`
- * `..find`
- * `..getAbilities`
- * `..getEmotes`
- * `..getMissions`
- * `..getWeapons`
- * `..goal`
- * `..isDefault`
- * `..isItemUsableByKit`
- * `..isItemUsableByTeam`
- * `..isPopItem`
- * `..kv`
- * `..levelReq`
- * `..locId`
- * `..maxUpgrade`
- * `..prereqMissionId`
- * `..purchasable`
- * `..repeatable`
- * `..resetMode`
- * `..rewards`
- * `..typeId`
- * `..widget`
+.itemdb
+..behavior
+..category
+..categoryId
+..categoryName
+..classId
+..consumable
+..criterias
+..daily
+..dependencies
+..equippable
+..find
+..getAbilities
+..getEmotes
+..getMissions
+..getWeapons
+..goal
+..isDefault
+..isItemUsableByKit
+..isItemUsableByTeam
+..isPopItem
+..kv
+..levelReq
+..locId
+..maxUpgrade
+..prereqMissionId
+..purchasable
+..repeatable
+..resetMode
+..rewards
+..typeId
+..widget
 
- * `.login`
- * `..completed`
- * `..error`
- * `..getSoldiersList`
- * `..kit`
- * `..level`
- * `..name`
- * `..onError`
- * `..onStateChanged`
- * `..personaId`
- * `..pickSoldier`
- * `..soldier`
- * `..soldierName`
- * `..start`
- * `..state`
+.login
+..completed
+..error
+..getSoldiersList
+..kit
+..level
+..name
+..onError
+..onStateChanged
+..personaId
+..pickSoldier
+..soldier
+..soldierName
+..start
+..state
 
- * `.matchmaking`
- * `..GSJoinAddress`
- * `..cancelSearch`
- * `..finalizeCancelSearch`
- * `..getPingSite`
- * `..joinByBookmark`
- * `..joinByMatchmaking`
- * `..joinByPlayerName`
- * `..lastError`
- * `..leaveQueue`
- * `..onGameStarted`
- * `..onPingResponse`
- * `..onQueueUpdated`
- * `..onStateChanged`
- * `..pingGameServers`
- * `..queuePosition`
- * `..queueSize`
- * `..setMaxNumberOfPingsInFlight`
- * `..state`
+.matchmaking
+..GSJoinAddress
+..cancelSearch
+..finalizeCancelSearch
+..getPingSite
+..joinByBookmark
+..joinByMatchmaking
+..joinByPlayerName
+..lastError
+..leaveQueue
+..onGameStarted
+..onPingResponse
+..onQueueUpdated
+..onStateChanged
+..pingGameServers
+..queuePosition
+..queueSize
+..setMaxNumberOfPingsInFlight
+..state
 
- * `.soldier`
- * `..CustBar`
- * `..ErrCode`
- * `..ItemId`
- * `..abortMission`
- * `..addCustomization`
- * `..canEquipItem`
- * `..canEquipItemInSlot`
- * `..closeMission`
- * `..commitChanges`
- * `..expirationDate`
- * `..flagTodaysDailyMissionAsViewed`
- * `..getEmoteInSlot`
- * `..getEquipmentInSlot`
- * `..getInventory`
- * `..getItemData`
- * `..getItemStatus`
- * `..getJustCompletedMissions`
- * `..getMissionInSlot`
- * `..getVisualItemInSlot`
- * `..getVisualItems`
- * `..giveItems`
- * `..hasCompletedMission`
- * `..hasItem`
- * `..hasNewDailyMission`
- * `..id`
- * `..kit`
- * `..level`
- * `..limit`
- * `..maxEmoteSlots`
- * `..maxEquipmentSlots`
- * `..maxVisualItemSlots`
- * `..parentid`
- * `..progress`
- * `..removeCustomization`
- * `..setAbilityInSlot`
- * `..setEmoteInSlot`
- * `..setInStore`
- * `..setMissionInSlot`
- * `..setVisualItemInSlot`
- * `..setWeaponInSlot`
- * `..slot`
- * `..swapEquipment`
- * `..timeLeft`
- * `..uses`
- * `..xp`
- * `..xpToNextLevel`
+.soldier
+..CustBar
+..ErrCode
+..ItemId
+..abortMission
+..addCustomization
+..canEquipItem
+..canEquipItemInSlot
+..closeMission
+..commitChanges
+..expirationDate
+..flagTodaysDailyMissionAsViewed
+..getEmoteInSlot
+..getEquipmentInSlot
+..getInventory
+..getItemData
+..getItemStatus
+..getJustCompletedMissions
+..getMissionInSlot
+..getVisualItemInSlot
+..getVisualItems
+..giveItems
+..hasCompletedMission
+..hasItem
+..hasNewDailyMission
+..id
+..kit
+..level
+..limit
+..maxEmoteSlots
+..maxEquipmentSlots
+..maxVisualItemSlots
+..parentid
+..progress
+..removeCustomization
+..setAbilityInSlot
+..setEmoteInSlot
+..setInStore
+..setMissionInSlot
+..setVisualItemInSlot
+..setWeaponInSlot
+..slot
+..swapEquipment
+..timeLeft
+..uses
+..xp
+..xpToNextLevel
 
- * `.video`
- * `..antialiasing`
- * `..bloom`
- * `..detectScheme`
- * `..dynamicLightingQuality`
- * `..dynamicShadowsQuality`
- * `..effectsQuality`
- * `..geometryQuality`
- * `..getAvailableAntialiasing`
- * `..getScreenResolutions`
- * `..lightingQuality`
- * `..recommended`
- * `..resolution`
- * `..scheme`
- * `..selectedDynamicLightingQuality`
- * `..selectedDynamicShadowsQuality`
- * `..selectedEffectsQuality`
- * `..selectedGeometryQuality`
- * `..selectedLightingQuality`
- * `..selectedResolution`
- * `..selectedScheme`
- * `..selectedTerrainQuality`
- * `..selectedTextureFiltering`
- * `..selectedTextureQuality`
- * `..startInFullscreen`
- * `..terrainQuality`
- * `..text`
- * `..textureFilteringQuality`
- * `..textureQuality`
- * `..value`
- * `..viewDistanceScale`
+.video
+..antialiasing
+..bloom
+..detectScheme
+..dynamicLightingQuality
+..dynamicShadowsQuality
+..effectsQuality
+..geometryQuality
+..getAvailableAntialiasing
+..getScreenResolutions
+..lightingQuality
+..recommended
+..resolution
+..scheme
+..selectedDynamicLightingQuality
+..selectedDynamicShadowsQuality
+..selectedEffectsQuality
+..selectedGeometryQuality
+..selectedLightingQuality
+..selectedResolution
+..selectedScheme
+..selectedTerrainQuality
+..selectedTextureFiltering
+..selectedTextureQuality
+..startInFullscreen
+..terrainQuality
+..text
+..textureFilteringQuality
+..textureQuality
+..value
+..viewDistanceScale
 
- * `.vip`
- * `..acceptInvitation`
- * `..acknowledgeRevocation`
- * `..canRefresh`
- * `..declineInvitation`
- * `..getInvitationList`
- * `..getList`
- * `..getRevokedList`
- * `..onInvitationAccepted`
- * `..onInvitationDeclined`
- * `..onListRefreshed`
- * `..onRevocationAcknowledged`
- * `..onServerRemoved`
- * `..refresh
+.vip
+..acceptInvitation
+..acknowledgeRevocation
+..canRefresh
+..declineInvitation
+..getInvitationList
+..getList
+..getRevokedList
+..onInvitationAccepted
+..onInvitationDeclined
+..onListRefreshed
+..onRevocationAcknowledged
+..onServerRemoved
+..refresh`
