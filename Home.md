@@ -9,4 +9,4 @@ greetz WV
 ## Contents
 
 * [General Game Information](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Information)
-* Research Information
+* [Research Information](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Research-Information)
