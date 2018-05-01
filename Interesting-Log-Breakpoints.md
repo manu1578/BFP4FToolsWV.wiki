@@ -21,4 +21,6 @@
 
 add these to the debugger x32dbg (ofc if ALSR is removed!) when attaching to the server. when editing, enter like this:
 
-![Set breakcondition to 0 and log condition to 1 to only produce logs](https://i.imgur.com/9uhhlrg.png)
+![](https://i.imgur.com/9uhhlrg.png)
+
+Set breakcondition to 0 and log condition to 1 to only produce logs
