@@ -17,6 +17,8 @@
 	00BF0B7B ##########state PlaceB is {d:eax}                                                       
 	00BF0F0C ##########closing reason  = {x:[ecx+0x128]}#########`
 
+[Example Log](https://pastebin.com/H5EMgPAJ)
+
 add these to the debugger x32dbg (ofc if ALSR is removed!) when attaching to the server. when editing, enter like this:
 
 ![Set breakcondition to 0 and log condition to 1 to only produce logs](https://i.imgur.com/9uhhlrg.png)
