@@ -1,0 +1,12 @@
+# Welcome to the BFP4FToolsWV wiki!
+
+This wiki contains all information I found during my research on Battle Field Play 4 Free. 
+
+Credits goto TheDomo for leaking the server files and to Zlofenix for contributing most of the Blaze information about the packets with his logs.
+
+greetz WV
+
+## Contents
+
+* General Game Information
+* Research Information
