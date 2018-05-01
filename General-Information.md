@@ -1,1 +1,12 @@
 # General Game Information
+
+* The game was produced by [Easy Studios](http://battlefield.wikia.com/wiki/Easy_Studios)
+* The game uses the [Refractor 2 Engine](http://battlefield.wikia.com/wiki/Refractor_2)
+* Its the first game to use the BlazeSDK
+* It uses [DirtySDKEAWebKit](https://github.com/xebecnan/EAWebkit/tree/master/EAWebKitSupportPackages/DirtySDKEAWebKit) in particular protossl of it for SSL
+* Because it uses the same engine, it shares alot of its codebase with other games
+* You can find the 2142 logo and plenty of references to it in the server executable
+* The game was active from 2010 - 2015
+* With the [Battle Field Bad Company 2 Server leak](https://www.unknowncheats.me/forum/battlefield-bad-company-2-a/64053-bfbc2-server-files-leak.html) there are also debug information available that can be used for compare reversing
+* There exists a 2010 version game and server executable but only a 2015 game executable (see google link on main github page)
+* Only the game executable uses [ASLR](https://en.wikipedia.org/wiki/Address_space_layout_randomization), which can be deactivated with a flag or tool, so offsets in IDA match in debuggers
