@@ -2,7 +2,7 @@
 * The QOS Process
 * maplist.con
 * SSL Bypass
-* RTTI
+* [RTTI](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Run-Time-Type-Information---RTTI)
 
 ## Dedicated Server Executable
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
