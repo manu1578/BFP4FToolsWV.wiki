@@ -2,7 +2,9 @@
 
 The game executable can be controlled from within the browser. To accomplish this, the webkit blends in new javascript objects into the `this` namespace, here a list of all known objects and their functionnames
 
-`	this
+`
+    
+	this
 	.audio
 	..canApply
 	..eax
