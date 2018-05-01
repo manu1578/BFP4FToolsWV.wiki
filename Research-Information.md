@@ -5,7 +5,7 @@
 * RTTI
 
 ## Dedicated Server Executable
-* Reversed Functions
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
 * Reactivate Blaze Logs
 * Remote Console, RCON
 * Interesting Log Breakpoints
