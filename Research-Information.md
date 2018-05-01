@@ -27,5 +27,5 @@ Here the research was done only for the 2015er executable, so all following link
 * [Battle Field Online](http://battlefield.wikia.com/wiki/Battlefield_Online) (2010, same game engine)
 * [Battle Field 1942](http://battlefield.wikia.com/wiki/Battlefield_1942) (2002, same style of server settings)
 * [Battle Field Vietnam](http://battlefield.wikia.com/wiki/Battlefield_Vietnam) (2004, same style of server settings)
-* [Battle Field 3](http://battlefield.wikia.com/wiki/Battlefield_3)(2011, very next game using blaze backend)
+* [Battle Field 3](http://battlefield.wikia.com/wiki/Battlefield_3)(2011, uses blaze, [has debug infos leaked](https://www.unknowncheats.me/forum/battlefield-3-a/71032-bf3-pdb-836535-a.html))
 * [Battle Field Bad Company 2](http://battlefield.wikia.com/wiki/Battlefield:_Bad_Company_2) (2010, uses blaze, [has debug infos leaked](https://www.unknowncheats.me/forum/battlefield-bad-company-2-a/64053-bfbc2-server-files-leak.html))
