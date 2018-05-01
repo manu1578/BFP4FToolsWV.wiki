@@ -13,7 +13,7 @@
 
 ## Game Executable
 Here the research was done only for the 2015er executable, so all following links refer to that exe
-* Reversed Functions
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
 * Reactivate Blaze Logs
 * Magma
 * Webserver
