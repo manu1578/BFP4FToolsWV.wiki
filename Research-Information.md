@@ -7,7 +7,7 @@
 ## Dedicated Server Executable
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
 * Reactivate Blaze Logs
-* Remote Console, RCON
+* [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
 * Interesting Log Breakpoints
 
 
