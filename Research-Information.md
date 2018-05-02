@@ -14,7 +14,7 @@
 ## Game Executable
 Here the research was done only for the 2015er executable, so all following links refer to that exe
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
-* Magma
+* [Magma](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Magma)
 * Webserver
 * [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
 
