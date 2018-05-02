@@ -27,3 +27,7 @@ Decoded this now looks like this:`
 	00 72 69 CF  04 00 08 00 61 93 F3 00 01 01 00 00 //0xcf6972 = "SVER"`
 
 where the first 4 bytes are the tag bytes, then one type byte and one byte offset to the next entry, the other values are unknown. But with the internal Blaze logs these are only needed for packets that are not send at all. The 4 Tag label bytes are a special 6 bit encoding used in Blaze, see [Blaze.cs](https://github.com/zeroKilo/BFP4FToolsWV/blob/master/BlazeLibWV/Blaze.cs) line 355
+
+to find a tagmap for a specific RPC command, search for the class string, the vmt will contain a function that returns it and that vmt will have the getTagInfoMap function as last entry
+
+![](https://i.imgur.com/Sz5n1oB.png)
