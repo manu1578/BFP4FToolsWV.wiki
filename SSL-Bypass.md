@@ -17,9 +17,4 @@ The goal is to bypass the checking of the SSL certificate, in order to do that, 
 ![](https://i.imgur.com/z6TmUPV.png)
 
 5. here the verifycertificate function should be used short before the end, note down its address and detour with f.e.
-`
-
-	signed int __cdecl VerifyCertificate(int a1, size_t *a2, char a3)
-	{
-		return 0;
-	}`
+`signed int __cdecl VerifyCertificate(int a1, size_t *a2, char a3) { return 0; }`
