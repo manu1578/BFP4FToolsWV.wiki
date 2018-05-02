@@ -6,6 +6,7 @@
 * [Reactivate Blaze Logs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reactivate-Blaze-Logs)
 * [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
 * [Environments](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Environments)
+* [Ingame Console](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Ingame-Console)
 
 ## Dedicated Server Executable
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
