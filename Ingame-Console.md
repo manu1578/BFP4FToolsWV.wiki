@@ -1,6 +1,6 @@
 # Ingame Console
 
-To activate the ingame console there needs to be the rendering of the hud aswell as the streaming of the input detoured:
+To activate the ingame console there needs to be the rendering of the hud aswell as the streaming of the input detoured (toggle with F12):
 
 [Source](https://www.unknowncheats.me/forum/battlefield-play4free/93074-console-unlocker.html) and [Source](https://www.unknowncheats.me/forum/battlefield-play4free/119961-console-unlocker-hep.html)
 
