@@ -7,6 +7,7 @@
 * [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
 * [Environments](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Environments)
 * [Ingame Console](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Ingame-Console)
+* [General Notes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Notes)
 
 ## Dedicated Server Executable
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
