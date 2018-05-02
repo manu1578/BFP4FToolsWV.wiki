@@ -1,6 +1,6 @@
 # Magma
 
-this http based service is used by the game only for logging in and giving status reports. it can be used to use https or http, but its easier to set it to http and the webserver to some other port, because then it doesnt use ssl. its also not really valid urls requests, as they contain colons in the url
+this http based service is used by the game only for logging in and giving status reports. it can be used to use https or http, but its easier to set it to http and the webserver to some other port, because then it doesnt use ssl. its also not really valid urls requests, as they contain colons in the url. to make the game use magma on port 80 and without ssl, use the start parameter: `+magmaProtocol http` and `+magmaHost 127.0.0.1`
 
 ## Requested URLs with GET
 
