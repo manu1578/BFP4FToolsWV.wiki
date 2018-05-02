@@ -5,6 +5,7 @@
 * [RTTI](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Run-Time-Type-Information---RTTI)
 * [Reactivate Blaze Logs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reactivate-Blaze-Logs)
 * [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
+* [Tag Info Maps](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Tag-Info-Maps)
 * [Environments](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Environments)
 * [Ingame Console](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Ingame-Console)
 * [General Notes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Notes)
