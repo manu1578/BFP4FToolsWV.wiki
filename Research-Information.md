@@ -3,10 +3,10 @@
 * [maplist.con](https://github.com/zeroKilo/BFP4FToolsWV/wiki/File-maplist.con)
 * [SSL Bypass](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-Bypass)
 * [RTTI](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Run-Time-Type-Information---RTTI)
+* [Reactivate Blaze Logs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reactivate-Blaze-Logs)
 
 ## Dedicated Server Executable
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
-* Reactivate Blaze Logs
 * [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
 
@@ -14,7 +14,6 @@
 ## Game Executable
 Here the research was done only for the 2015er executable, so all following links refer to that exe
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
-* Reactivate Blaze Logs
 * Magma
 * Webserver
 * [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
