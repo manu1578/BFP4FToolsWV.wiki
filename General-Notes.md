@@ -8,13 +8,13 @@
 * blaze packets contain a header and a payload, the header tells which procedure to tell, the payload contains its calling data
 * the header defines a combination of "component" and "command", like f.e. "AuthComponent" and its member function "preAuth"
 * you need to implement all called functions from all used components
-* in order to guess at least the structure you need to find the TdfInfoMaps (see taginfomaps)
-* in order to guess its content you need to find the actual handler functions (see taginfomaps)
+* in order to guess at least the structure you need to find the TdfInfoMaps ([see taginfomaps](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Tag-Info-Maps))
+* in order to guess its content you need to find the actual handler functions ([see taginfomaps](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Tag-Info-Maps))
 * payload has a treelike structure of "fields" that have a label and data, the data in turn can be f.e. a list of more fields, etc.
 * the labels are always 4 uppercase letters (including space) and are encoded in 3 bytes (see packetviewer of me3pse for converting those, or blazelib code)
 * there are multiple modes to blaze: client to client (p2p, like in me3, someone hosts, someone joins) or client to server (client hosts match on server, server lets other clients join and tells creator)
 * blaze is meant as "backend" between either client to client or client to server, which can be different platforms (f.e. server on linux, client on console) and have a normalized way of doing basic tasks like matchmaking and login
-* EA uses its own SSL implementation called "ProtoSSL" (see download.txt), this can be used to find its functions easier
-* there is a 2015 and 2010 client, but only a 2010 server, that got leaked, and all my re is done mostly on the 2015er client alone, the server should behave similar, just asks for other commands ofc
-* as for bfp4f theres no live server to watch traffic from, you can make assumption by compare with bf4 and me3 blaze emulator
+* EA uses its own SSL implementation called "ProtoSSL", this can be used to find its functions easier
+* there is a 2015 and a 2010 client, but only a 2010 server, that got leaked
+* as for bfp4f theres no live server to watch traffic from, you can make assumption by compare with bf3, bf4 and me3 blaze emulator
 * the " 127.0.0.1 gosredirector.ea.com" redirection in hosts file makes the OS return that IP (localhost) for that URL that the game will use to find EAs servers and with the edit this backend
