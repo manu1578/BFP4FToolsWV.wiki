@@ -1,7 +1,7 @@
 # Research Information
 * [The QOS Process](https://github.com/zeroKilo/BFP4FToolsWV/wiki/The-QOS-Process)
 * [maplist.con](https://github.com/zeroKilo/BFP4FToolsWV/wiki/File-maplist.con)
-* SSL Bypass
+* [SSL Bypass](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-Bypass)
 * [RTTI](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Run-Time-Type-Information---RTTI)
 
 ## Dedicated Server Executable
