@@ -26,6 +26,7 @@ Here the research was done only for the 2015er executable, so all following link
 
 
 ## Codebase related Games
+* [Compare Reversing](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Compare-Reversing)
 * [Battle Field 2](http://battlefield.wikia.com/wiki/Battlefield_2) (2005, same game engine)
 * [Battle Field 2142](http://battlefield.wikia.com/wiki/Battlefield_2142) (2006, same game engine)
 * [Battle Field Heroes](http://battlefield.wikia.com/wiki/Battlefield_Heroes) (2009, same game engine)
