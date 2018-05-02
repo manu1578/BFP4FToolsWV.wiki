@@ -6,7 +6,7 @@
 * Blaze Log Offset Game = 0xB247A0
 * Blaze Log Offset Server = 0xAFFB30
 
-As in other blaze using games, an internal log of the blaze packets is generated, but the resulting the logging function where cut away by the compiler and now only reside as single ret-opcode stubs. In order to reactivate them, you need to detour them, but microsoft's detour library has a problem with such short functions, so here a manual way to detour them:
+As in other blaze using games, an internal log of the blaze packets is generated, but the resulting logging function where cut away by the compiler and now only reside as single ret-opcode stubs. In order to reactivate them, you need to detour them, but microsoft's detour library has a problem with such short functions, so here a manual way to detour them:
 
 `
 
