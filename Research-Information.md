@@ -13,6 +13,7 @@
 
 ## Dedicated Server Executable
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
+* [Static Classes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Static-Classes-Server)
 * [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
 * [LAN Mode](https://github.com/zeroKilo/BFP4FToolsWV/wiki/LAN-Mode)
