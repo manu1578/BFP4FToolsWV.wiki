@@ -1,3 +1,7 @@
+# Python exposed functions
+
+these functions can be used over the "host" object
+
 * custo_listItems
 * debug_onPythonException
 * rcon_invoke
