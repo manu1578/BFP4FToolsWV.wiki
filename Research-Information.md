@@ -12,7 +12,7 @@
 * [Python](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Python)
 
 ## Dedicated Server Executable
-* [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Game)
+* [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Server)
 * [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
 * [Static Classes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Static-Classes-Server)
 * [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
