@@ -1,7 +1,8 @@
 # Interesting Log Breakpoints
 `
 
-	Software Log Text                                                                                
+	Software Log Text                                     
+	00418D10 ##########Setting {s:[esp +4]} = 0x{x:[esp + 8]}                                                                               
 	00946140 #########endingfunc1 called, arg1={d:[esp + 4]}, arg2={d:[esp + 8]}, arg3={d:[esp + C]} 
 	00A7C800 ##########text = {s:[esp + C]}                                                          
 	00B05557 ##########closing something, ebp = {x:ebp}, [ebp + 4] = {x:[ebp +4]}                    
