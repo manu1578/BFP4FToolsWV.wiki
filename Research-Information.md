@@ -31,7 +31,8 @@ Here the research was done only for the 2015er executable, so all following link
 
 ## Codebase related Games
 * [Compare Reversing](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Compare-Reversing)
-* [Battle Field 2](http://battlefield.wikia.com/wiki/Battlefield_2) (2005, same game engine)
+* [Blaze Master Server](https://www.unknowncheats.me/forum/battlefield-3-a/106564-blaze-master-server.html)
+* [Battle Field 2](http://battlefield.wikia.com/wiki/Battlefield_2) (2005, same game engine, [ded server](https://www.bf-games.net/downloads/954/bf2-dedicated-server-150-linux-build-153153-8020.html))
 * [Battle Field 2142](http://battlefield.wikia.com/wiki/Battlefield_2142) (2006, same game engine)
 * [Battle Field Heroes](http://battlefield.wikia.com/wiki/Battlefield_Heroes) (2009, same game engine)
 * [Battle Field Online](http://battlefield.wikia.com/wiki/Battlefield_Online) (2010, same game engine)
