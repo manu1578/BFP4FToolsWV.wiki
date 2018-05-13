@@ -2,7 +2,7 @@
 * [The QOS Process](https://github.com/zeroKilo/BFP4FToolsWV/wiki/The-QOS-Process)
 * [maplist.con](https://github.com/zeroKilo/BFP4FToolsWV/wiki/File-maplist.con)
 * [SSL Bypass](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-Bypass)
-* [SSL/TLS Cyphersuits](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-TLS-Ciphersuits)
+* [SSL/TLS Cyphersuits](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-TLS-Ciphersuites)
 * [RTTI](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Run-Time-Type-Information---RTTI)
 * [Reactivate Blaze Logs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reactivate-Blaze-Logs)
 * [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
