@@ -19,3 +19,15 @@ The goal is to bypass the checking of the SSL certificate, in order to do that, 
 5. here the verifycertificate function should be used short before the end, note down its address and detour with f.e.
 
 `signed int __cdecl VerifyCertificate(int a1, size_t *a2, char a3) { return 0; }`
+
+## 2010er Client
+
+`.text:00AAE540 VerifyCertificate proc near`
+
+you can simply search and replace following byte pattern:
+
+'83 7C 24 04 00 56 57 8B  F0 74 3D 8D BE C0 01 00`
+
+to
+
+`C3 7C 24 04 00 56 57 8B  F0 74 3D 8D BE C0 01 00`
