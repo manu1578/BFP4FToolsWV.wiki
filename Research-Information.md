@@ -1,4 +1,5 @@
 # Research Information
+* [Hosts File](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Hosts-File)
 * [The QOS Process](https://github.com/zeroKilo/BFP4FToolsWV/wiki/The-QOS-Process)
 * [maplist.con](https://github.com/zeroKilo/BFP4FToolsWV/wiki/File-maplist.con)
 * [SSL Bypass](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-Bypass)
