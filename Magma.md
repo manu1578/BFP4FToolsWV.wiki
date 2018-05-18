@@ -14,6 +14,8 @@ Response: `
 		<success>
 			<token code="NEW_TOKEN">SIxmvSLJSOwKPq5WZ3FL5KIRNJVCLp4Jgs_3mJcY2yJahXxR5mTRGUsi6PKhA4X1jpuVMxHJQv3WQ3HnQfvKeG60hRugA</token>
 		</success>`
+(*note* : the server will requests this too, but has a key in its html headers, return that key instead of the token, also remove the part 'code="NEW_TOKEN"')
+
 
 Request: /api/relationships/roster/nucleus:PID
 
