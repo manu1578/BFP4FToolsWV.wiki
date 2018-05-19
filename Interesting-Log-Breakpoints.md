@@ -21,6 +21,8 @@
 
 [Example Log](https://pastebin.com/H5EMgPAJ)
 
+[Example Log for CryptArc4Apply](https://pastebin.com/i1PMyGpq)
+
 add these to the debugger x32dbg (ofc if ALSR is removed!) when attaching to the server. when editing, enter like this:
 
 ![](https://i.imgur.com/9uhhlrg.png)
