@@ -13,7 +13,7 @@ The filename should be `Video.con` and filled with this:
 ## SetResolution settings
 
 * Minimal setting 800x600 @30Hz
-* Maximal setting 1920x1080 @480Hz
+* Maximal setting 1920x1080 @240Hz
 
 ## SetVideoOptionScheme settings
 
