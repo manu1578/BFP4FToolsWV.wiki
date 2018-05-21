@@ -17,4 +17,4 @@ The filename should be `Video.con` and filled with this:
 * 2 = medium
 * 3 = high
 * 4 = medium, no fog
-* 5 = super high
+* 5 = super high (buggy)
