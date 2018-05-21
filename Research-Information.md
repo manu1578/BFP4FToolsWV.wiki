@@ -16,21 +16,21 @@
 * [Video Settings](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Video-Settings)
 
 ## Dedicated Server Executable
-* [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Server)
-* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
-* [Static Classes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Static-Classes-Server)
-* [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
 * [LAN Mode](https://github.com/zeroKilo/BFP4FToolsWV/wiki/LAN-Mode)
+* [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Server)
+* [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Server)
+* [Static Classes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Static-Classes-Server)
 
 
 ## Game Executable
 Here the research was done only for the 2015er executable, so all following links refer to that exe
-* [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Game)
-* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
-* [Magma](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Magma)
-* [Webserver](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Web-Server)
 * [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
+* [Magma](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Magma)
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
+* [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Game)
+* [Webserver](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Web-Server)
 
 
 ## Codebase related Games
