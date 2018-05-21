@@ -1,6 +1,6 @@
 # Remote Admin Console - RCON
 
-in order to use and activate the console, relative to the game basefolder, the must exist a folder called "admin", in there have to be 2 files:
+in order to use and activate the console, relative to the game basefolder, there must exist a folder called "admin", in there have to be 2 files:
 
 **default.cfg**
 
