@@ -10,6 +10,11 @@ The filename should be `Video.con` and filled with this:
 * `VideoSettings.setVideoOptionScheme 3`
 * `VideoSettings.setStartInFullscreen 0`
 
+## SetResolution settings
+
+* Minimal setting 800x600 @30Hz
+* Maximal setting 1920x1080 @480Hz
+
 ## SetVideoOptionScheme settings
 
 * 0 = super low
