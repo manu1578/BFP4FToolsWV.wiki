@@ -15,4 +15,9 @@ and **[default.py](https://github.com/art567/bf2placebo/blob/master/content/admi
 
 now the server should start with port 4711 open and the adminutils can be used
 
+##Play 4 Free Command Center
+
+there exist a tool already that comes with a GUI
+
+http://bfp4fcc.com/
 
