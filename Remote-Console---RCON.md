@@ -17,7 +17,7 @@ now the server should start with port 4711 open and the adminutils can be used
 
 ## Play 4 Free Command Center
 
-there exist a tool already that comes with a GUI
+there exists a tool already that comes with a GUI
 
 http://bfp4fcc.com/
 
