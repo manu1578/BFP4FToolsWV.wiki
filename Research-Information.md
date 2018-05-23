@@ -24,14 +24,16 @@
 * [Static Classes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Static-Classes-Server)
 
 
-## Game Executable
-Here the research was done only for the 2015er executable, so all following links refer to that exe
+## Game Executables
 * [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
 * [Magma](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Magma)
-* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
 * [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Game)
 * [Webserver](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Web-Server)
 
+### 2010 Client
+
+### 2015 Client
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
 
 ## Codebase related Games
 * [Compare Reversing](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Compare-Reversing)
