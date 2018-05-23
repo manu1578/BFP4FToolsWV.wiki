@@ -31,9 +31,10 @@
 * [Webserver](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Web-Server)
 
 ### 2010 Client
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game-2010)
 
 ### 2015 Client
-* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game)
+* [Reversed Functions](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Reversed-Functions-Game-2015)
 
 ## Codebase related Games
 * [Compare Reversing](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Compare-Reversing)
