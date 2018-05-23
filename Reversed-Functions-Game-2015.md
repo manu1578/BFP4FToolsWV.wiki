@@ -360,4 +360,4 @@
  * `00DC8440	_stricmp_0`
  * `00DC8460	strrchr`
  * `00F11740	GetGameState`
- * `00F11760	GetJoinType
+ * `00F11760	GetJoinType`
