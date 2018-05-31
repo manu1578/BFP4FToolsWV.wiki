@@ -3,6 +3,7 @@
 * [Environments](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Environments)
 * [General Notes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Notes)
 * [Hosts File](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Hosts-File)
+* [IDA Debug Databases](https://github.com/zeroKilo/BFP4FToolsWV/wiki/IDA-Debug-Database)
 * [Ingame Console](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Ingame-Console)
 * [Make Redirector use TCP](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Make-Redirector-use-TCP-instead-of-SSL)
 * [maplist.con](https://github.com/zeroKilo/BFP4FToolsWV/wiki/File-maplist.con)
