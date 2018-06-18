@@ -120,11 +120,11 @@
 		PNET (union : 2) = {
 		VALU = {
 			EXIP = {
-			IP = 1341744986 (0x4FF9675A)
+			IP = 
 			PORT = 3659 (0x0E4B)
 			}
 			INIP = {
-			IP = 3232281136 (0xC0A8B230)
+			IP = 
 			PORT = 3659 (0x0E4B)
 			}
 		}
