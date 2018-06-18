@@ -1,6 +1,6 @@
+# Join By Bookmark 
 `
 
-	//joinByBookmark 
 	//[0004:0067] Game Manager Component:getFullGameData
 	GetFullGameDataRequest = {
 		GIDL = [
@@ -8,9 +8,11 @@
 		PIDL = [
 		[0] = "test-server"
 		]
-	}
+	}`
 	
-	//joinByMatchmaking 
+# Join By Matchmaking 
+`
+
 	//[0004:000D] Game Manager Component:startMatchmaking
 	StartMatchmakingRequest = {
 		ATTR = [
@@ -103,9 +105,11 @@
 		SIDL = [
 		]
 		VOIP = VOIP_DISABLED (0) (0x00000000)
-	}
+	}`
 	
-	//joinByPlayerName 
+# Join By PlayerName 
+`
+
 	//[0004:0009] Game Manager Component:joinGame
 	JoinGameRequest = {
 		ATTR = [
