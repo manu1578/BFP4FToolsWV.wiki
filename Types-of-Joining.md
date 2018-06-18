@@ -104,9 +104,6 @@
 		]
 		VOIP = VOIP_DISABLED (0) (0x00000000)
 	}
-	PingResponse = {
-		STIM = 1529349602 (0x5B2805E2)
-	}
 	
 	//joinByPlayerName 
 	//[0004:0009] Game Manager Component:joinGame
