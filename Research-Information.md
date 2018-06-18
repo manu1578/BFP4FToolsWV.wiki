@@ -15,6 +15,7 @@
 * [SSL/TLS Cyphersuites](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-TLS-Ciphersuites)
 * [Tag Info Maps](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Tag-Info-Maps)
 * [Video Settings](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Video-Settings)
+* [Blaze: Types of Joining](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Types-of-Joining)
 
 ## Dedicated Server Executable
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
