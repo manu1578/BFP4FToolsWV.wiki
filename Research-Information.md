@@ -1,5 +1,4 @@
 # Research Information
-* [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
 * [Environments](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Environments)
 * [General Notes](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Notes)
 * [Hosts File](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Hosts-File)
@@ -15,7 +14,11 @@
 * [SSL/TLS Cyphersuites](https://github.com/zeroKilo/BFP4FToolsWV/wiki/SSL-TLS-Ciphersuites)
 * [Tag Info Maps](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Tag-Info-Maps)
 * [Video Settings](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Video-Settings)
+
+## Blaze
+* [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
 * [Blaze: Types of Joining](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Types-of-Joining)
+* [Blaze: Async Notification IDs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Async-Notification)
 
 ## Dedicated Server Executable
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
