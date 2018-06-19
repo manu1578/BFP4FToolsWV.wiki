@@ -28,3 +28,17 @@
 * 0xCA: `NotifyAdminListChange`
 * 0xDC: `NotifyCreateDynamicDedicatedServerGame`
 * 0xE6: `NotifyGameNameChange`
+
+## PlaygroupsComponent
+
+* 0x32: `NotifyDestroyPlaygroup`
+* 0x33: `NotifyJoinPlaygroup`
+* 0x34: `NotifyMemberJoinedPlaygroup`
+* 0x35: `NotifyMemberRemovedFromPlaygroup`
+* 0x36: `NotifyPlaygroupAttributesSet`
+* 0x4B: `NotifyMemberAttributesSet`
+* 0x4F: `NotifyLeaderChange`
+* 0x50: `NotifyMemberPermissionsChange`
+* 0x55: `NotifyJoinControlsChange`
+* 0x56: `NotifyXboxSessionInfo`
+* 0x57: `NotifyXboxSessionChange`
