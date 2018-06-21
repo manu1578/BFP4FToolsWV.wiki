@@ -6,7 +6,7 @@
 		GIDL = [
 		]
 		PIDL = [
-		[0] = "test-server"
+		[0] = "f5193367-c991-4429-aee4-8d5f3adab938"
 		]
 	}`
 	
