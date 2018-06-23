@@ -1,4 +1,4 @@
-## GameManager
+## GameManager 2010
 
 * 0xA:  `NotifyMatchmakingFailed`
 * 0xC:  `NotifyMatchmakingAsyncStatus`
@@ -29,7 +29,45 @@
 * 0xDC: `NotifyCreateDynamicDedicatedServerGame`
 * 0xE6: `NotifyGameNameChange`
 
-## PlaygroupsComponent
+## GameManager 2015
+
+* 0xA: `NotifyMatchmakingFailed´
+* 0xC: `NotifyMatchmakingAsyncStatus´
+* 0xF: `NotifyGameCreated´
+* 0x10: `NotifyGameRemoved´
+* 0x14: `NotifyGameSetup´
+* 0x15: `NotifyPlayerJoining´
+* 0x16: `NotifyJoiningPlayerInitiateConnections´
+* 0x17: `NotifyPlayerJoiningQueue´
+* 0x18: `NotifyPlayerPromotedFromQueue´
+* 0x19: `NotifyPlayerClaimingReservation´
+* 0x1E: `NotifyPlayerJoinCompleted´
+* 0x28: `NotifyPlayerRemoved´
+* 0x3C: `NotifyHostMigrationFinished´
+* 0x46: `NotifyHostMigrationStart´
+* 0x47: `NotifyPlatformHostInitialized´
+* 0x50: `NotifyGameAttribChange´
+* 0x5A: `NotifyPlayerAttribChange´
+* 0x5F: `NotifyPlayerCustomDataChange´
+* 0x64: `NotifyGameStateChange´
+* 0x6E: `NotifyGameSettingsChange´
+* 0x6F: `NotifyGameCapacityChange´
+* 0x70: `NotifyGameReset´
+* 0x71: `NotifyGameReportingIdChange´
+* 0x73: `NotifyGameSessionUpdated´
+* 0x74: `NotifyGamePlayerStateChange´
+* 0x75: `NotifyGamePlayerTeamChange´
+* 0x76: `NotifyGameTeamIdChange´
+* 0x77: `NotifyProcessQueue´
+* 0x78: `NotifyPresenceModeChanged´
+* 0x79: `NotifyGamePlayerQueuePositionChange´
+* 0xC9: `NotifyGameListUpdate´
+* 0xCA: `NotifyAdminListChange´
+* 0xDC: `NotifyCreateDynamicDedicatedServerGame´
+* 0xE6: `NotifyGameNameChange´
+
+
+## PlaygroupsComponent 2010 and 2015
 
 * 0x32: `NotifyDestroyPlaygroup`
 * 0x33: `NotifyJoinPlaygroup`
