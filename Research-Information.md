@@ -17,8 +17,9 @@
 
 ## Blaze
 * [Blaze Enums](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Enums)
-* [Blaze: Types of Joining](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Types-of-Joining)
-* [Blaze: Async Notification IDs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Async-Notification)
+* [Blaze Components](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Components)
+* [Blaze Types of Joining](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Types-of-Joining)
+* [Blaze Async Notification IDs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Async-Notification)
 
 ## Dedicated Server Executable
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
