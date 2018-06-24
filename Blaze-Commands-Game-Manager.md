@@ -1,14 +1,14 @@
 # Blaze Commands GameManager
 
-* `1: ceateGame`
-* `2: destroyGame`
-* `3: advanceGameState`
-* `4: setGameSettings`
-* `5: setPlayerCapacity`
-* `6: setPresenceMode`
-* `7: setGameAttributes`
-* `8: setPlayerAttributes`
-* `9: joinGame`
+* `0x1: ceateGame`
+* `0x2: destroyGame`
+* `0x3: advanceGameState`
+* `0x4: setGameSettings`
+* `0x5: setPlayerCapacity`
+* `0x6: setPresenceMode`
+* `0x7: setGameAttributes`
+* `0x8: setPlayerAttributes`
+* `0x9: joinGame`
 * `0xB: removePlayer`
 * `0xD: startMatchmaking`
 * `0xE: cancelMatchmaking`
