@@ -1,3 +1,7 @@
 # Blaze Components
 
-* 0x0004 = [Game Manager]()
+* 0x0001 = [Authentication]()
+* 0x0004 = [Game Manager](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Commands-Game-Manager)
+* 0x0007 = [Stats]()
+* 0x0009 = [Util]()
+* 0x7802 = [User Session]()
