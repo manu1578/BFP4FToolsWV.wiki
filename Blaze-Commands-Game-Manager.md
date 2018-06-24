@@ -1,6 +1,6 @@
 # Blaze Commands GameManager
 
-* `0x1: ceateGame`
+* `0x1: createGame`
 * `0x2: destroyGame`
 * `0x3: advanceGameState`
 * `0x4: setGameSettings`
