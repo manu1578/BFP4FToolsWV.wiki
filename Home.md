@@ -6,8 +6,6 @@ Credits goto TheDomo for leaking the server files and to Zlofenix for contributi
 
 greetz WV
 
-PS: if you need the working files I used: [working_files](https://drive.google.com/file/d/1eO8pHqhJroIAHDaLJX6U74xl2lE8XPCk/edit) and [last test files](https://drive.google.com/file/d/1d-7lyNjFKreZq8B5Xen8R63KmDHknnG_/view)
-
 ## Contents
 
 * [General Game Information](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Information)
