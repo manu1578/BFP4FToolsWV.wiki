@@ -93,7 +93,7 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..version
 	
 	.general
-	..getWindowSize
+	..getWindowSize *
 	..autoReload
 	..cancel
 	..apply
@@ -151,7 +151,7 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..GSJoinAddress
 	..cancelSearch
 	..finalizeCancelSearch
-	..getPingSite
+	..getPingSite *
 	..joinByBookmark
 	..joinByMatchmaking
 	..joinByPlayerName
@@ -161,10 +161,10 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..onPingResponse
 	..onQueueUpdated
 	..onStateChanged
-	..pingGameServers
+	..pingGameServers *
 	..queuePosition
 	..queueSize
-	..setMaxNumberOfPingsInFlight
+	..setMaxNumberOfPingsInFlight *
 	..state
 	
 	.soldier
@@ -261,3 +261,5 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..onRevocationAcknowledged
 	..onServerRemoved
 	..refresh`
+
+`*` = not available in 2010 client
