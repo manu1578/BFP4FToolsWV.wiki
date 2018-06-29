@@ -25,6 +25,43 @@ Response: `
 	<roster relationships="0"/>
 	<success code="SUCCESS"/>`
 
+Request: /api/nucleus/name/PID
+
+Response: `<name>_playername_</name>`
+
+Request: /api/nucleus/entitlements/PID
+
+Response: `
+
+	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+	<entitlements count="18">
+		<entitlement>
+			<entitlementId>1</entitlementId>
+			<entitlementTag>3001-UNLM-</entitlementTag>
+			<useCount>0</useCount>
+			<grantDate>Jun-29-2018 17:51:34 UTC</grantDate>
+			<terminationDate/>
+			<status>ACTIVE</status>
+		</entitlement>
+		<entitlement>
+			<entitlementId>2</entitlementId>
+			<entitlementTag>3005-UNLM-</entitlementTag>
+			<useCount>0</useCount>
+			<grantDate>Jun-29-2018 17:51:34 UTC</grantDate>
+			<terminationDate/>
+			<status>ACTIVE</status>
+		</entitlement>
+		...
+		<entitlement>
+			<entitlementId>18</entitlementId>
+			<entitlementTag>2168-UNLM-</entitlementTag>
+			<useCount>0</useCount>
+			<grantDate>Jun-29-2018 17:51:34 UTC</grantDate>
+			<terminationDate/>
+			<status>ACTIVE</status>
+		</entitlement>
+	</entitlements>`
+
 ## Requested URLS with POST
 
 * /api/dc/submit 
