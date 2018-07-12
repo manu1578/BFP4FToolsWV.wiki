@@ -73,6 +73,7 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..enableMusic
 	..firstTimePlaying
 	..hostServer
+	..joinGame
 	..loadingProgress
 	..mapName
 	..markTutorialAsCompleted
