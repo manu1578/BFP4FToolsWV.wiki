@@ -18,6 +18,15 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..onConnectionLost
 	..onConnectionEstablished
 	
+	.bookmarks
+	..getList
+	..remove
+	..canRefresh
+	..refresh
+	..onServerAdded
+	..onServerRemoved
+	..onListRefreshed
+
 	.controls
 	.._defaultGameControlMap
 	..activeMap
@@ -69,6 +78,18 @@ The game executable can be controlled from within the browser. To accomplish thi
 	.frontendCoreLoop
 	..asyncPaint
 	
+	.friends
+	..getList
+	..canRefresh
+	..refresh
+	..search
+	..getSearchResults
+	..remove
+	..onRefreshComplete
+	..onSearchComplete
+	..onAddComplete
+	..onRemoveComplete
+
 	.game
 	..enableMusic
 	..firstTimePlaying
@@ -132,6 +153,9 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..typeId
 	..widget
 	
+	.localization
+	..lang
+
 	.login
 	..completed
 	..error
