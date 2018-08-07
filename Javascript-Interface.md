@@ -19,6 +19,7 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..onConnectionEstablished
 	
 	.bookmarks
+	..add
 	..getList
 	..remove
 	..canRefresh
@@ -79,6 +80,7 @@ The game executable can be controlled from within the browser. To accomplish thi
 	..asyncPaint
 	
 	.friends
+	..add
 	..getList
 	..canRefresh
 	..refresh
