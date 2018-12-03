@@ -32,6 +32,7 @@
 
 ## Game Executables
 * [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
+* [Javascript Events](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Events)
 * [Magma](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Magma)
 * [Startup Commands](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Startup-Commands-Game)
 * [Webserver](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Web-Server)
