@@ -1,6 +1,6 @@
 # Game Content Modding Ressources
 
-Here a list of ressources with the bf2 game file format and editing it
+Here a list of ressources for editing the bf2 game files
 
 ## Leveleditors:
 * [BF2 Editor](https://www.moddb.com/games/battlefield-2/downloads/battlefield-2-editor-v13)
