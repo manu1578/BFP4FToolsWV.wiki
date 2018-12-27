@@ -10,3 +10,4 @@ greetz WV
 
 * [General Game Information](https://github.com/zeroKilo/BFP4FToolsWV/wiki/General-Information)
 * [Research Information](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Research-Information)
+* [Game Content Modding Ressources](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Game-Content-Modding-Ressources)
