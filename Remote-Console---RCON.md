@@ -17,7 +17,7 @@ now the server should start with port 4711 open and the adminutils can be used
 
 ## Existing RCON Tools
 
-there exist tools already that comes with a GUI
+there exist tools already that come with a GUI
 
 * [Play 4 Free Command Center](http://bfp4fcc.com/)
 * [BattlefieldTools BFP4F Servertool](https://github.com/dyhli/bfp4f-servertool)
