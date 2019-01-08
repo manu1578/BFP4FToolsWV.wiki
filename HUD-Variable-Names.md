@@ -1,6 +1,6 @@
 # HUD Variable names
 
-these variable names are for using in hud coding... f.e. like this
+The scripting of the hood is mostly in the file `nods/main/Menu_server.zip` where the hud scripts are stored. It also contains a readme.txt on the basic usage of the menu code. this code uses variable names for placeholders and are used f.e. like this
 
 `hudBuilder.setTextNodeStringVariable        KilledByName`
 
