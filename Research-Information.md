@@ -31,6 +31,7 @@
 
 
 ## Game Executables
+* [HUD Variable Names](https://github.com/zeroKilo/BFP4FToolsWV/wiki/HUD-Variable-Names)
 * [Javascript Interface](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Interface)
 * [Javascript Events](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Javascript-Events)
 * [Magma](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Magma)
