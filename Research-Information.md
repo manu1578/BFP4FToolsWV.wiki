@@ -22,6 +22,7 @@
 * [Blaze Async Notification IDs](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Blaze-Async-Notification)
 
 ## Dedicated Server Executable
+* [Console Methods Dump](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Console-Method-Dump)
 * [Interesting Log Breakpoints](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Interesting-Log-Breakpoints)
 * [LAN Mode](https://github.com/zeroKilo/BFP4FToolsWV/wiki/LAN-Mode)
 * [Remote Console, RCON](https://github.com/zeroKilo/BFP4FToolsWV/wiki/Remote-Console---RCON)
